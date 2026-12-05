@@ -1,8 +1,8 @@
 # One Emoji for the Market Today
 
 [![entry](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
-[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/rank.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
-[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/reward.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
+[![rank](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/fhrianata-muse/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/rank.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
+[![reward](https://make.fun/badge/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/fhrianata-muse/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7/reward.svg)](https://make.fun/c/u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7)
 
 One emoji for the market today. One emoji only, no words.
 
